@@ -9,23 +9,26 @@ Then, just input the State and the city, The weather and temp will show:
 
 
 The code:
+
 HTML:
-```<div ng-app="weather" ng-controller="weatherctrl">```
-    ```State&nbsp<input type="text"  ng-model="startlocation" id="startlocation"/><br/>```
-    ```City&nbsp&nbsp&nbsp<input type="text"  ng-model="endlocation" id="endlocation" /><br/>```
-    ```<button id="btn" ng-click="getWeather()"> Show Weather </button>```
-    ```<br/>```
-    ```<br/>```
-    ```<h2>The Weather in {{startlocation}}, {{endlocation}} is</h2>```
-    ```<br/>```
-    ```Weather: <input type="text" id="weather"><br/><br/>```
-    ```Temp: <input type="text" id="temp">F```
+
+`<div ng-app="weather" ng-controller="weatherctrl">
+    State&nbsp<input type="text"  ng-model="startlocation" id="startlocation"/><br/>
+    City&nbsp&nbsp&nbsp<input type="text"  ng-model="endlocation" id="endlocation" /><br/>
+    <button id="btn" ng-click="getWeather()"> Show Weather </button>
+    <br/>
+    <br/>
+    <h2>The Weather in {{startlocation}}, {{endlocation}} is</h2>
+    <br/>
+    Weather: <input type="text" id="weather"><br/><br/>
+    Temp: <input type="text" id="temp">F
     
-    ```<div class="weatherModule">```
-        ```<p class="currentConditions" ng-bind-html-unsafe="currentweather.html"></p>```
-        ```<div class="currentIcon" ng-bind-html-unsafe="currentIcon.html"></div>```
-    ```</div>```
-```</div>```
+    <div class="weatherModule">
+        <p class="currentConditions" ng-bind-html-unsafe="currentweather.html"></p>
+        <div class="currentIcon" ng-bind-html-unsafe="currentIcon.html"></div>
+    </div>
+</div>
+`
 
 Script :
 `<script>`
