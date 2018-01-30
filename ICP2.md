@@ -61,9 +61,9 @@ Then, put everything in a and b:
 
 And then, put the value in a and b to the input we create before to show the result:
 
- temp = data.current_observation.temp_f;
-                    weather = data.current_observation.weather;
-                    document.getElementById('weather').value=weather;
-                    document.getElementById('temp').value=temp;
+ `temp = data.current_observation.temp_f;`
+                    `weather = data.current_observation.weather;`
+                    `document.getElementById('weather').value=weather;`
+                    `document.getElementById('temp').value=temp;`
 
-The the result will work.
+Then the result will work.
