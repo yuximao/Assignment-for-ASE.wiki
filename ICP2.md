@@ -12,61 +12,58 @@ The code:
 
 HTML:
 
-`<div ng-app="weather" ng-controller="weatherctrl">
-    State&nbsp<input type="text"  ng-model="startlocation" id="startlocation"/><br/>
-    City&nbsp&nbsp&nbsp<input type="text"  ng-model="endlocation" id="endlocation" /><br/>
+Fiest, create some text input and a button to input the city name:
+Dont forget to give a id to each input.
+
+    City<input type="text"  ng-model="endlocation" id="endlocation" /><br/>
+
     <button id="btn" ng-click="getWeather()"> Show Weather </button>
-    <br/>
-    <br/>
+
+
+And add a title to show the weather:
     <h2>The Weather in {{startlocation}}, {{endlocation}} is</h2>
-    <br/>
+
+
+Those two input are for the result:
+
+
     Weather: <input type="text" id="weather"><br/><br/>
     Temp: <input type="text" id="temp">F
     
-    <div class="weatherModule">
-        <p class="currentConditions" ng-bind-html-unsafe="currentweather.html"></p>
-        <div class="currentIcon" ng-bind-html-unsafe="currentIcon.html"></div>
-    </div>
-</div>
-`
+Then is the script part:
 
 Script :
-`<script>
-    angular.module('GoogleDirection', [])
-        .controller('googlemapoutput', function ($scope) {
-            var map;
-            var mapOptions;
-            var directionsDisplay = new google.maps.DirectionsRenderer({
-                draggable: true
-            });
-            var directionsService = new google.maps.DirectionsService();
-            $scope.initialize = function () {
-                var pos = new google.maps.LatLng(0, 0);
-                var mapOptions = {
-                    zoom: 3,
-                    center: pos
-                };
-                map = new google.maps.Map(document.getElementById('map-canvas'),
-                    mapOptions);
-            };
-            $scope.calcRoute = function () {
-                var end = document.getElementById('endlocation').value;
-                var start = document.getElementById('startlocation').value;
-                var request = {
-                    origin: start,
-                    destination: end,
-                    travelMode: google.maps.TravelMode.DRIVING
-                };
 
-                directionsService.route(request, function (response, status) {
-                    if (status == google.maps.DirectionsStatus.OK) {
-                        directionsDisplay.setMap(map);
-                        directionsDisplay.setDirections(response);
-                        console.log(status);
-                    }
-                });
-            };
-            google.maps.event.addDomListener(window, 'load', $scope.initialize);
-        });
-`
+First find the api for the weather and put the temp and weather into a set:
 
+    `angular.module('GoogleDirection', [])`
+        `.controller('googlemapoutput', function ($scope) {`
+            `var map;`
+            `var mapOptions;`
+            `var directionsDisplay = new google.maps.DirectionsRenderer({`
+                `draggable: true`
+            `});`
+            `var directionsService = new google.maps.DirectionsService();`
+            `$scope.initialize = function () {`
+
+
+Then, put everything in a and b:
+
+
+            .controller('weatherctrl', function($scope, $http) {
+
+            $scope.getWeather = function() {
+                var a=document.getElementById('startlocation').value;
+                var b=document.getElementById('endlocation').value;
+                $http.get('https://api.wunderground.com/api/36b799dc821d5836/conditions/q/'+a+'/'+b+'.json').success(function(data) {
+                    console.log(data);
+
+
+And then, put the value in a and b to the input we create before to show the result:
+
+ temp = data.current_observation.temp_f;
+                    weather = data.current_observation.weather;
+                    document.getElementById('weather').value=weather;
+                    document.getElementById('temp').value=temp;
+
+The the result will work.
