@@ -1,3 +1,47 @@
+### Name: maoyuxi
+### id:19
+
+## Result
+
+The main page:
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/4.1.png)
+
+
+Type the login name nad password:
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/4.2.png)
+
+
+The translate page:
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/4.3.png)
+
+
+You can select many different language here:
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/4.4.png)
+
+
+We use english to belar here:  
+
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/4.5.png)
+
+
+Try some english and it will translate:
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/4.6.png)
+
+
+
+
 ## Code:
 first cange the lofin information:
 
