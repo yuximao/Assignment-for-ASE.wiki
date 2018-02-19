@@ -265,3 +265,21 @@ Then, just  inflate the layout and load the info window content:
       `}`
     `});`
 `}`
+
+
+
+## The result:
+
+The main page:
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/5-1.png)
+
+
+The location:
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/5-2.png)
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/5-3.png)
