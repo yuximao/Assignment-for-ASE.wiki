@@ -1,4 +1,8 @@
-The main code:
+Link for code:
+https://github.com/yuximao/Assignment-for-ASE/tree/master/icp5
+
+
+## The main code and steps:
 
 Firstly put this one in the build.gradle:
 
