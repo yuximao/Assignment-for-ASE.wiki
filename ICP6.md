@@ -1,3 +1,16 @@
+ICP6
+
+Yuxi mao
+
+no.19
+
+
+The code have too many file can`t upload, so i save as a zip.
+
+
+
+
+
 ## The main code:
 
 
@@ -82,6 +95,42 @@ Confirm the password:
         `return false;`
     `});`
 
+
+
+
+## The resure:
+
+
+
+The main page, two button here:
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/6.1.PNG)
+
+
+
+Register first:
+
+the eamil should be correct:
+
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/6.3.PNG)
+
+
+
+Then we can login now. using the acount we just add before:
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/6.2.PNG)
+
+
+
+Then we login. it will shows the information for us:
+
+
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/6.4.PNG)
 
 
 
