@@ -89,12 +89,11 @@ and in mongo.js:
 
 
 `
-            <div>
-                <input type="text" class="search" name="search" placeholder="Search for phone number" ng-model="formData.fname" required />
-                <br/><br/>
-                <input type="submit" name="search" value="Search"/>
-
-            </div>`
+    <div>
+    <input type="text" class="search" name="search" placeholder="Search for phone number" ng-model="formData.fname" required />
+    <br/><br/>
+    <input type="submit" name="search" value="Search"/>
+     </div>`
 
 
 9.And add the search function at mongo.js:
