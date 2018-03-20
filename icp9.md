@@ -57,7 +57,50 @@ and in mongo.js:
 
 
 `
-var findUserwithPhone = function(db,callback) {
+ MongoClient.connect(url, function(err, db) {
+        db=db.db('icp9');
+        if(err)
+        {
+            res.write("Failed, Error while connecting to Database");
+            res.end();
+        }
+        insertDocument(db, req.body, function() {
+            res.write("Successfully inserted");
+            res.end();
+        });
+    });
+})`
+
+
+
+6. Then, open the page, and input the information:
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/9.5.PNG)
+
+
+
+7.After input, the new information will shows on the database:
+
+![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/9.6.PNG)
+
+
+
+8.Then, add a div for search, include input and button in the end of index.html:
+
+
+`
+            <div>
+                <input type="text" class="search" name="search" placeholder="Search for phone number" ng-model="formData.fname" required />
+                <br/><br/>
+                <input type="submit" name="search" value="Search"/>
+
+            </div>`
+
+
+9.And add the search function at mongo.js:
+
+
+`var findUserwithPhone = function(db,callback) {
     var cursor = db.collection('demoase').find({"phone":"Sidrah"});
     cursor.each(function(err,doc) {
         assert.equal(err,null);
@@ -72,12 +115,3 @@ var findUserwithPhone = function(db,callback) {
 
 
 
-6. Then, open the page, and input the information:
-
-![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/9.5.PNG)
-
-
-
-7.After input, the new information will shows on the database:
-
-![](https://github.com/yuximao/Assignment-for-ASE/blob/master/Picture/9.6.PNG)
